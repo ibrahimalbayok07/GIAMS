@@ -1,0 +1,23 @@
+# Compiled files
+out/
+bin/
+build/
+dist/
+*.class
+*.jar
+
+# Generated at run time
+flights_log.txt
+
+# IDE files
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+Thumbs.db
+.DS_Store

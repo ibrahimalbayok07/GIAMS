@@ -1,0 +1,6 @@
+# id|name|nationality|passport|expiry(yyyy-MM-dd)|destination
+PAS-1|Ahmad Hassan|Palestinian|P001122|2029-01-01|Cairo
+PAS-2|Mona Ali|Palestinian|P003344|2028-05-10|Cairo
+PAS-3|Khaled Omar|Palestinian|P005566|2030-11-20|Cairo
+PAS-4|Sara Yousef|Palestinian|P007788|2026-03-15|Istanbul
+PAS-5|Yaser Darwish|Egyptian|E009900|2031-07-01|Cairo
