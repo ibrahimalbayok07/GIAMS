@@ -130,15 +130,10 @@ Keep the working directory at the project root so that `passengers.txt` is found
 
 ## Project history
 
-This started as my semester project for *Programming Language (2) — COMP 2102* at the
-University College of Applied Sciences (UCAS), Gaza. After the course, I completed it with:
-
-- the full status workflow and crew rules
-- waiting-list and alternative-flight handling
-- the Swing GUI
-- the console menu
-- saving passengers back to file
+A project I built while learning Java and Object-Oriented Programming.
+I later extended it using AI tools (Claude) as a learning aid, adding
+crew rules, a waiting list, a Swing GUI and a console menu.
 
 ## Author
 
-**Ibrahim Albayok** — Cybersecurity Engineering student, UCAS, Gaza.
+**Ibrahim Albayok** — learning software development, Gaza, Palestine.
